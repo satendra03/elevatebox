@@ -26,17 +26,27 @@ const App = () => {
             <CourseHighlights />
             <UpgradesSection />
             <AlumniLogos />
-            <Testimonials />
-            <CareerSteps />
+            <div id="reviews" className="scroll-mt-24">
+                <Testimonials />
+            </div>
+            <div id="curriculum" className="scroll-mt-24">
+                <CareerSteps />
+            </div>
             <DoubtClarification />
-            <PlacementStats />
-            <HiringPartners />
+            <div id="job-support" className="scroll-mt-24">
+                <PlacementStats />
+                <HiringPartners />
+            </div>
             <VideoTestimonials />
             <Certification />
             <ComparisonTable />
             <Awards />
-            <PricingSection />
-            <FAQSection />
+            <div id="fee" className="scroll-mt-24">
+                <PricingSection />
+            </div>
+            <div id="faqs" className="scroll-mt-24">
+                <FAQSection />
+            </div>
             <LearnerExperiences />
             <MediaCoverage />
         </Layout>

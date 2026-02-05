@@ -1,6 +1,5 @@
 
 import React from 'react';
-import { alumniLogos } from '../../data/courseData';
 
 export function AlumniLogos() {
   return (
@@ -15,19 +14,11 @@ export function AlumniLogos() {
             </span> are Alumni of
         </h2>
         
-        <div className="flex flex-wrap justify-center items-center gap-8 md:gap-16 opacity-80 grayscale hover:grayscale-0 transition-all duration-500">
-            {alumniLogos.map((logo, index) => (
-                <div key={index} className="h-8 md:h-12 flex items-center justify-center">
-                    <img 
-                        src={logo.src} 
-                        alt={logo.name} 
-                        className="max-h-full w-auto object-contain hover:scale-110 transition-transform duration-300"
-                    />
-                </div>
-            ))}
+        <div className="flex flex-wrap justify-center items-center gap-8 md:gap-16">
+            <img src="/images/alumni/1.avif" alt="alumni" />
         </div>
         
-        <p className="mt-8 text-sm text-gray-500 font-medium tracking-wide">and many more...</p>
+        <p className="mt-4 text-sm text-gray-500 font-medium tracking-wide">and many more...</p>
       </div>
     </div>
   );

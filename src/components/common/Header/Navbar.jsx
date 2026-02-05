@@ -28,15 +28,13 @@ export function Navbar() {
         isScrolled ? 'shadow-sm py-2' : 'py-3'
       }`}
     >
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 mt-3">
         <div className="flex items-center justify-between">
           
           {/* Logo */}
           <div className="shrink-0 flex items-center gap-2 cursor-pointer">
              <div className="flex flex-col leading-none">
-                {/* <span className="text-xl font-bold text-[#4B3DE3] tracking-tight">NXT WAVE</span> */}
-                {/* <span className="text-lg font-bold text-[#4B3DE3] tracking-wider opacity-90">INTENSIVE</span> */}
-                <img src="/images/logo.webp" alt="logo" />
+                <img src="/images/logo.webp" alt="logo" className='w-52' />
              </div>
           </div>
 

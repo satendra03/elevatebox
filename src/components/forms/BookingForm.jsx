@@ -14,10 +14,14 @@ export function BookingForm() {
 
     return (
         <div className="bg-white rounded-2xl shadow-xl p-6 md:p-8 w-full max-w-md relative z-10 border border-gray-100">
-            <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6 leading-tight">
+            <h2 className="text-xl md:text-2xl text-gray-900 mb-6 leading-tight">
                 Book a Live Demo <br />
                 <span className="text-gray-900">For </span>
-                <span className="text-[#4B3DE3] underline decoration-[#4B3DE3] decoration-2 underline-offset-4">Free</span>
+                <span className="relative">Free
+                    <svg className="absolute w-full h-3 -bottom-1 left-0 text-[#8B5CF6]" viewBox="0 0 200 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                         <path d="M2.00025 6.99997C61.4116 2.05949 133.435 -0.671068 198.001 2.49997" stroke="currentColor" strokeWidth="10" strokeLinecap="round"/>
+                    </svg>
+                </span>
                 <span> !</span>
             </h2>
 
@@ -96,7 +100,7 @@ export function BookingForm() {
                 </div>
 
                 <button type="submit" className="w-full bg-[#4B3DE3] text-white font-bold py-3.5 rounded-lg hover:bg-[#3d31b8] active:scale-[0.98] transition-all shadow-lg hover:shadow-[#4B3DE3]/25 mt-2">
-                    Request Callback
+                    Book My Demo
                 </button>
             </form>
         </div>

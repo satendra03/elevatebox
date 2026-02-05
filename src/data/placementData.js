@@ -1,16 +1,7 @@
 export const hiringCompanies = [
-  "https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg",
-  "https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg",
-  "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg",
-  "https://upload.wikimedia.org/wikipedia/commons/9/96/Microsoft_logo_%282012%29.svg",
-  "https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg",
-  "https://upload.wikimedia.org/wikipedia/commons/c/ca/Sony_logo.svg",
-  "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Tata_Consultancy_Services_Logo.svg/2560px-Tata_Consultancy_Services_Logo.svg.png",
-  "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Infosys_logo.svg/2560px-Infosys_logo.svg.png",
-  "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Wipro_Primary_Logo_Color_RGB.svg/2560px-Wipro_Primary_Logo_Color_RGB.svg.png",
-  "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Accenture.svg/2560px-Accenture.svg.png",
-  "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Cisco_logo_blue_2016.svg/2560px-Cisco_logo_blue_2016.svg.png",
-  "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Slack_Icon.png/512px-Slack_Icon.png",
+  "/images/stats/company-1.avif",
+  "/images/stats/company-2.avif",
+  "/images/stats/company-3.avif"
 ];
 
 export const studentPlacements = [
